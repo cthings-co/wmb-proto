@@ -29,6 +29,8 @@ message MbMessage {
      uint32 header = 1;
      uint32 version = 2;
      Cmd cmd = 3;
+     // Nonzero on v3 one-shot requests and their direct replies.
+     fixed64 request_id = 4;
      Payload payload = 5;
 }
 
